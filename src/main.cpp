@@ -15,7 +15,6 @@ void my_main(void *)
     while (true)
     {
         lcd_cls();
-        // j'aime les glaces
 
         lcd_locate(0, 10);
         lcd_printf("Mbed App Shield!");
