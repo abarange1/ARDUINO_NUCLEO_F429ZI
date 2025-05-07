@@ -252,9 +252,11 @@ bool automate_jeu(bool up, bool down, bool left, bool right)
         case victoire:
             digitalWrite(PB0, 1);
             digitalWrite(PB7, 1);
+            digitalWrite(PB14, 1);
             vTaskDelay(5000);
             digitalWrite(PB0, 0);
             digitalWrite(PB7, 0);
+            digitalWrite(PB14, 0);
             etat = depart;
             break;
 
