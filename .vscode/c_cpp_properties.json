@@ -2,7 +2,11 @@
     "configurations": [
         {
             "name": "Win32",
-            "configurationProvider": "ms-vscode.cmake-tools"
+            "configurationProvider": "ms-vscode.cmake-tools",
+            "includePath": [
+                "${default}",
+                "${workspaceFolder}/Arduino_Core_STM32/cores/arduino"
+            ]
         },
         {
             "name": "Mac",
