@@ -84,7 +84,7 @@ void my_main(void *)
             // }
             value = ((float)pixels[i] - (float)my_min)/((float)my_max - (float)my_min);
             Serial.printf("%.3f\n", value);
-            
+        }   
 
         vTaskDelay(100 / portTICK_PERIOD_MS);
     }
