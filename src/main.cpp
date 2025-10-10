@@ -85,13 +85,13 @@ void my_main(void *)
     while (true)
     {
         flags = xEventGroupWaitBits(eflags, 0x11, pdTRUE, pdFALSE, -1);
-        if ((flags & 0x10) == 0x10)
+        if ((flags & 0x01) == 0x10)
         {
             j = j - 1;
             if (j < 0)
                 j = 9;
         }
-        if ((flags & 0x01) == 0x01)
+        if ((flags & 0x10) == 0x01)
         {
             j = j + 1;
             if (j > 9)
