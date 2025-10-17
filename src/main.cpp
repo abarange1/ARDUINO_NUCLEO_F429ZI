@@ -97,6 +97,7 @@ void my_main(void *)
             if (j > 9)
                 j = 0;
         }
+        
         motif = 0x0001 << j;
         tx_message_bar.buf[0] = (uint8_t)(motif >> 8);
         tx_message_bar.buf[1] = (uint8_t)(motif & 0x00FF);
